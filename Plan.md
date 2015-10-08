@@ -15,3 +15,4 @@
 - Share logs for anonymous or with password
 - Support Mobile web
 - Support other programming languages
+- Integration git
