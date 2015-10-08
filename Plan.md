@@ -1,5 +1,4 @@
-- It's just draft and simple plan.
-- There is no bug fix plan.
+It's just draft and simple plan.
 
 ## 1.1.0
 - Dim colors on console at log's level is Error or fatal.
