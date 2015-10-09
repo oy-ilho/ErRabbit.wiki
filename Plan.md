@@ -7,7 +7,7 @@ It's just draft and simple plan.
 ## 1.x
 - Support python
 - Visual analysis view
-- Notification
+- Notification with warning status system
 
 ## Not assigned
 - Mark famous library package like Springframeworks icon on Visual stackTrace view.
