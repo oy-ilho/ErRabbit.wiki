@@ -8,6 +8,7 @@ It's just draft and simple plan.
 - Support python
 - Visual analysis view
 - Notification with warning status system
+- Monthly graph
 
 ## Not assigned
 - Mark famous library package like Springframeworks icon on Visual stackTrace view.
