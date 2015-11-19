@@ -3,11 +3,12 @@ It's just draft and simple plan.
 ## 1.1.0
 - Dim colors on console at log's level is Error or fatal.
 - Search log
+- Custom event stream
+- Notification with warning status system
 
 ## 1.x
 - Support python
 - Visual analysis view
-- Notification with warning status system
 - Monthly graph
 
 ## Not assigned
