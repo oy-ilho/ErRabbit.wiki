@@ -5,3 +5,5 @@ Welcome to the ErRabbit wiki!
 
 ## [Troubleshooting](Troubleshooting)
  Do you have a trouble using ErRabbit?
+
+## [Member]
