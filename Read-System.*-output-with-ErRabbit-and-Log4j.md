@@ -105,3 +105,4 @@ Feel free to open an issue and point this article If you have a related question
 **Regards,**
 
 **ErRabbit Team**
+Written by @Mauricio Carvalho https://github.com/maurcarvalho)
